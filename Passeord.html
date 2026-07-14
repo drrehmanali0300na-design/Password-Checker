@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Password Checker</title>
+
+<link rel="stylesheet" href="password.css">
+
+</head>
+
+
+<body>
+
+
+<div class="main-card">
+
+
+    <div class="icon">
+        🔐
+    </div>
+
+
+    <h1>Password Checker</h1>
+
+    <p class="subtitle">
+        Test your password security instantly
+    </p>
+
+
+
+    <div class="password-box">
+
+        <input 
+        type="password"
+        id="password"
+        placeholder="Enter your password">
+
+
+        <span id="togglePassword">
+            👁️
+        </span>
+
+    </div>
+
+
+
+    <button onclick="checkPassword()">
+        Check Password
+    </button>
+
+
+
+
+    <div class="requirements">
+
+
+        <h2>Password Requirements</h2>
+
+
+        <p id="length">
+            ❌ Minimum 8 characters
+        </p>
+
+
+        <p id="upper">
+            ❌ One uppercase letter
+        </p>
+
+
+        <p id="lower">
+            ❌ One lowercase letter
+        </p>
+
+
+        <p id="number">
+            ❌ One number
+        </p>
+
+
+        <p id="special">
+            ❌ One special character
+        </p>
+
+
+    </div>
+
+
+
+    <div id="result"></div>
+
+
+
+</div>
+
+
+
+<script src="Password.js"></script>
+
+
+</body>
+
+</html>
